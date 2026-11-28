@@ -6,6 +6,8 @@ I build AI tools for on-call engineers. At Target, I connect alerts with service
 
 ## Selected projects
 
+**[Toron](https://github.com/susmitbanerjee/Toron)** is a CPU-first model I’m building to classify infrastructure failures from error messages, including database deadlocks and refused connections. I started with a [TF-IDF and logistic regression baseline](https://github.com/susmitbanerjee/Toron/blob/master/src/toron/model/baseline.py) and am building a transformer with a target of fewer than five million parameters. [PyTorch attention implementation](https://github.com/susmitbanerjee/Toron/blob/master/src/toron/model/attention.py)
+
 **[mcpfault](https://github.com/susmitbanerjee/mcpfault)** tests how AI agents recover when a tool call goes wrong. One test lets a payment succeed, drops the response, then checks the ledger to see whether the agent paid twice. [Spring AI test scenario](https://github.com/susmitbanerjee/mcpfault/blob/master/examples/spring-ai-agent/lost-payment.fault.yaml)
 
 **[Vectorbea](https://github.com/susmitbanerjee/vectorbea)** runs long-lived AI workflows. Its Kotlin workers save a checkpoint when a run needs human approval, release the worker slot, and resume after a decision. [How I handled fair scheduling across workflows](https://github.com/susmitbanerjee/vectorbea/blob/master/engineering-vectorbea/content/articles/fair-scheduling-for-a-shared-worker-fleet.mdx)
