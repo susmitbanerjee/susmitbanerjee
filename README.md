@@ -10,7 +10,7 @@ I build AI tools for on-call engineers. At Target, I connect alerts with service
 
 **[Vectorbea](https://github.com/susmitbanerjee/vectorbea)** runs long-lived AI workflows. Its Kotlin workers save a checkpoint when a run needs human approval, release the worker slot, and resume after a decision. [How I handled fair scheduling across workflows](https://github.com/susmitbanerjee/vectorbea/blob/master/engineering-vectorbea/content/articles/fair-scheduling-for-a-shared-worker-fleet.mdx)
 
-**[Floe](https://github.com/susmitbanerjee/IceBlink)** is a pre-alpha Rust query engine that lets you use `psql` to read Apache Iceberg tables in place. Its test suite sends TPC-H queries over the PostgreSQL wire protocol and compares the answers with DuckDB. [Query correctness tests](https://github.com/susmitbanerjee/IceBlink/blob/main/tests/tpch.rs)
+**[IceBlink](https://github.com/susmitbanerjee/IceBlink)** is a pre-alpha Rust query engine that lets you use `psql` to read Apache Iceberg tables in place. Its test suite sends TPC-H queries over the PostgreSQL wire protocol and compares the answers with DuckDB. [Query correctness tests](https://github.com/susmitbanerjee/IceBlink/blob/main/tests/tpch.rs)
 
 **[RaftKV](https://github.com/susmitbanerjee/RaftKV)** is my Java 21 implementation of Raft leader election and log replication. A seeded simulator lets me replay a network partition or node crash and check whether the cluster can elect a leader and commit again. [Deterministic simulator](https://github.com/susmitbanerjee/RaftKV/blob/main/raft-sim/src/main/java/raftkv/sim/SimRunner.java)
 
