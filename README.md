@@ -1,6 +1,6 @@
 # Susmit Banerjee
 
-Senior Engineer at Target · Bengaluru, India
+L5 Engineer(ML & AI) at Target · Bengaluru, India
 
 I build AI tools for on-call engineers. At Target, I connect alerts with service dependencies, past incidents, and recent code changes to help engineers investigate production failures. Before Target, I built a workflow engine for financial datasets at JPMorgan Chase. Most of my production work is in Java, Kotlin, and Python.
 
